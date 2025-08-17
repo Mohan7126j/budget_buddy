@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BudgetBuddy</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>BudgetBuddy</h2>
+    <ul>
+      <li><a href="#">Dashboard</a></li>
+      <li><a href="#">Categories</a></li>
+      <li><a href="#">Reports</a></li>
+      <li><a href="#">Settings</a></li>
+    </ul>
+  </aside>
+
+  <!-- Main -->
+  <div class="main">
+    <!-- Header -->
+    <header class="header">
+      <div class="balance">Total Balance: <strong>$5,400</strong></div>
+      <div class="profile">👤 Alex</div>
+    </header>
+
+    <!-- Overview Cards -->
+    <section class="cards">
+      <div class="card income">
+        <h3>Total Income</h3>
+        <p>$7,200</p>
+      </div>
+      <div class="card expense">
+        <h3>Total Spent</h3>
+        <p>$1,800</p>
+      </div>
+      <div class="card saving">
+        <h3>Savings %</h3>
+        <p>65%</p>
+      </div>
+      <div class="card">
+        <h3>Top Spending</h3>
+        <p class="expense">Food & Dining</p>
+      </div>
+    </section>
+
+    <!-- Content Split -->
+    <section class="content">
+      <!-- Transaction Table -->
+      <div class="transactions">
+        <h3>Recent Transactions</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Category</th>
+              <th>Amount</th>
+              <th>Type</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>12 Aug</td>
+              <td>Salary</td>
+              <td class="income">+ $3,600</td>
+              <td>Income</td>
+            </tr>
+            <tr>
+              <td>13 Aug</td>
+              <td>Food</td>
+              <td class="expense">- $120</td>
+              <td>Expense</td>
+            </tr>
+            <tr>
+              <td>14 Aug</td>
+              <td>Transport</td>
+              <td class="expense">- $60</td>
+              <td>Expense</td>
+            </tr>
+            <tr>
+              <td>15 Aug</td>
+              <td>Bills</td>
+              <td class="expense">- $300</td>
+              <td>Expense</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Breakdown -->
+      <div class="breakdown">
+        <h3>Spending Breakdown</h3>
+        <div class="bar-group">
+          <div class="bar-label">Food (70%)</div>
+          <div class="bar">
+            <div class="bar-fill food"></div>
+          </div>
+        </div>
+        <div class="bar-group">
+          <div class="bar-label">Transport (50%)</div>
+          <div class="bar">
+            <div class="bar-fill transport"></div>
+          </div>
+        </div>
+        <div class="bar-group">
+          <div class="bar-label">Bills (35%)</div>
+          <div class="bar">
+            <div class="bar-fill bills"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

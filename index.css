@@ -1,0 +1,194 @@
+
+    :root {
+      --income: #2ecc71;  /* green */
+      --expense: #e74c3c; /* red */
+      --savings: #f1c40f; /* yellow */
+      --bg: #f5f6fa;
+      --text: #2c3e50;
+      --sidebar: #34495e;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 220px;
+      background: var(--sidebar);
+      color: #fff;
+      padding: 20px;
+    }
+
+    .sidebar h2 {
+      margin-bottom: 30px;
+      text-align: center;
+      font-size: 1.3em;
+    }
+
+    .sidebar ul {
+      list-style: none;
+    }
+
+    .sidebar ul li {
+      margin: 18px 0;
+    }
+
+    .sidebar ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .sidebar ul li a:hover {
+      color: var(--savings);
+    }
+
+    /* Main content */
+    .main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 25px;
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .balance {
+      font-size: 1.2em;
+    }
+
+    .profile {
+      background: var(--sidebar);
+      color: #fff;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 0.9em;
+    }
+
+    /* Overview cards */
+    .cards {
+      display: flex;
+      gap: 20px;
+      padding: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: #fff;
+      padding: 20px;
+      flex: 1;
+      min-width: 200px;
+      border-radius: 8px;
+      box-shadow: 0px 2px 6px rgba(0,0,0,0.05);
+    }
+
+    .card h3 {
+      font-size: 1em;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 1.2em;
+      font-weight: bold;
+    }
+
+    .income { color: var(--income); }
+    .expense { color: var(--expense); }
+    .saving { color: var(--savings); }
+
+    /* Transaction + breakdown area */
+    .content {
+      display: flex;
+      gap: 20px;
+      padding: 0 20px 20px;
+      flex-wrap: wrap;
+    }
+
+    /* Table */
+    .transactions {
+      flex: 2;
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0px 2px 6px rgba(0,0,0,0.05);
+      overflow-x: auto;
+    }
+
+    .transactions table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .transactions th, .transactions td {
+      text-align: left;
+      padding: 12px;
+      border-bottom: 1px solid #eee;
+    }
+
+    .transactions th {
+      background: #f8f8f8;
+    }
+
+    /* Spending breakdown */
+    .breakdown {
+      flex: 1;
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0px 2px 6px rgba(0,0,0,0.05);
+    }
+
+    .bar-group {
+      margin-bottom: 15px;
+    }
+
+    .bar-label {
+      margin-bottom: 6px;
+      font-size: 0.9em;
+      font-weight: 500;
+    }
+
+    .bar {
+      background: #eee;
+      border-radius: 8px;
+      height: 16px;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 8px;
+    }
+
+    .food { width: 70%; background: var(--expense); }
+    .transport { width: 50%; background: var(--expense); }
+    .bills { width: 35%; background: var(--expense); }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .cards {
+        flex-direction: column;
+      }
+      .content {
+        flex-direction: column;
+      }
+    }
+  
